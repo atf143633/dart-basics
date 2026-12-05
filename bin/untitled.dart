@@ -1,68 +1,87 @@
-void main(){
-  // About Me
- String name = 'Mohamed Atef';
- int age = 20;
- String country = 'Egypt';
- bool isStudent = true;
+void main() {
+  // Type conversion in Dart
+  // String -> int , double
+  // String -> int
+  String num = "2";
+  int number = int.parse(num);
+  // String -> Double
+  String num1 = "2.8";
+  double number1 = double.parse(num);
 
- print('Name:$name');
- print('Age:$age');
- print('Country:$country');
- print('Student:$isStudent');
 
-print('========================================');
- //  Favorite Things
-  String favoriteProgrammingLanguage = "Dart";
-  String favoriteColor = "black";
-  int favoriteNumber = 4;
-  String favoriteFood = "Meat";
+  String num2;
+  int num3 = 6;
+  num2 = num3.toString();
 
-  print(favoriteProgrammingLanguage);
-  print(favoriteColor);
-  print(favoriteNumber);
-  print(favoriteFood);
+  print(number + 8);
+  print(number1 + 8);
+  print(num2);
 
- print('========================================');
- // Shopping Receipt
- String productName = "Mac 2022";
- double price = 20.0;
- int quantity  = 3;
- bool isAvailability = true;
- double totalPrice = price * quantity;
- print("Shopping Receipt:");
- print("Product: $productName");
- print("Price: $price\$");
- print("Quantity: $quantity");
- print("Available: $isAvailability");
- print("Total Price: $totalPrice\$");
+  // Double -> int
+  double salary = 600.8;
+  int sa = salary.toInt();
+  print(sa);
 
- print('========================================');
- // Student Grades
-  String studentName = "Mohamed";
-  double mathGrade = 85;
-  double englishGrade = 90;
-  double programmingGrade = 90;
-  bool attendanceStatus = true;
+  int numver = 5;
+  double sa1 = numver.toDouble();
+  print(numver);
 
-  double averageGrade = (mathGrade + englishGrade + programmingGrade) / 3;
-  print("Student: $studentName");
-  print("Math: $mathGrade");
-  print("English: $englishGrade");
-  print("Programming: $programmingGrade");
-  print("Attendance: $attendanceStatus");
-  print("Average: $averageGrade");
 
- print('========================================');
-  // Movie Information
-  String movieName = "Naruto";
-  int releaseYear = 2014;
-  double rating = 8.4;
-  bool isOnNetflix = true;
-  int numberActor = 5;
-  print(" --------Movie Summary---------");
-  print("Name: $movieName");
-  print("Release Year:$releaseYear");
-  print("Rating:$rating");
-  print("Available on Netflix: $isOnNetflix");
-  print("Main Actors: $numberActor");
+  Set weekday = {
+    "sun",
+    "Mon",
+    "Tue",
+    "Wed",
+    "Thu",
+    "Fri",
+    "Sat",
+    "sun",
+    "memo"
+  }; // ليست مرتبه
+  print(weekday.elementAt(7));
+  List weekdayList = [
+    "sun",
+    "Mon",
+    "Tue",
+    "Wed",
+    "Thu",
+    "Fri",
+    "Sat",
+    "sun"
+  ]; // عناصر مراتبه
+  print(weekdayList);
+
+  Map<String, String> myDetails = {
+    'name': 'John Doe',
+    'address': 'USA',
+    'fathername': 'Soe Doe'
+  };
+  print(myDetails["name"]);
+
+  Map<String,Map<String,Map<String, String>>> preTime = {
+    "data": {
+      "timings": {
+        "Fajr": "06:03",
+        "Sunrise": "08:06",
+        "Dhuhr": "12:04",
+        "Asr": "13:44",
+        "Sunset": "16:03",
+        "Maghrib": "16:03",
+        "Isha": "17:59",
+        "Imsak": "05:53",
+        "Midnight": "00:04",
+        "Firstthird": "21:24",
+        "Lastthird": "02:45"
+      },
+
+    }
+  };
+  print(preTime["data"]!["timings"]!["Asr"]);
+
+  // const , final
+  const double pi = 3.14;
+ // pi = 55.5; // error const can not assaign value after initlalized;
+ // const double sasa; // Must be initalized
+  final double pu;
+  pu = 3.15;
 }
